@@ -16,10 +16,10 @@ const Footer = () => {
         <div className="footer-section">
           <h3>Follow Us</h3>
           <div className="social-icons">
-            <a href="#" aria-label="Website">🌐</a>
-            <a href="#" aria-label="Instagram">📸</a>
-            <a href="#" aria-label="Twitter">🐦</a>
-            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="" aria-label="Website">🌐</a>
+            <a href="" aria-label="Instagram">📸</a>
+            <a href="" aria-label="Twitter">🐦</a>
+            <a href="" aria-label="YouTube">▶️</a>
           </div>
         </div>
 
