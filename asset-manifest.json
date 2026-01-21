@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/afsanamujawar2491-hue/NewYearWebsite/static/css/main.3873a9db.css",
+    "main.js": "/afsanamujawar2491-hue/NewYearWebsite/static/js/main.c21837a3.js",
+    "index.html": "/afsanamujawar2491-hue/NewYearWebsite/index.html",
+    "main.3873a9db.css.map": "/afsanamujawar2491-hue/NewYearWebsite/static/css/main.3873a9db.css.map",
+    "main.c21837a3.js.map": "/afsanamujawar2491-hue/NewYearWebsite/static/js/main.c21837a3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3873a9db.css",
+    "static/js/main.c21837a3.js"
+  ]
+}
